@@ -13,7 +13,7 @@ export default function Home() {
             조서윤
           </h1>
           <p className="break-keep text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
-            안녕하세요! 바이브 코딩을 배우고 있는 대학생입니다.
+            한양대학교 경영학부
           </p>
         </div>
       </section>
